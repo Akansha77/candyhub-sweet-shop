@@ -283,15 +283,4 @@ However, human oversight was essential for:
 
 This project is licensed under the MIT License.
 
-## 👤 Author
-
-**Anshu**  
-Built with ❤️ as part of the TDD Kata challenge - December 2024
-
-### Contact
-- GitHub: [@anshu](https://github.com/anshu)
-- Project developed for academic purposes
-
 ---
-
-**Disclaimer**: This is an educational project demonstrating full-stack development with TDD principles. Payment processing is simulated and no real transactions occur.
